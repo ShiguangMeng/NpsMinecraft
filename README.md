@@ -9,6 +9,16 @@
 
 两者由同一条本地回环 UDP 链路驱动：**模组采集并推送，插件接收并呈现**。
 
+| 项 | 值 |
+| --- | --- |
+| 插件标识 | `com.nps.dynamicisland` |
+| 程序集 | `NpsMinecraft.dll` |
+| 宿主要求 | NotchPeninsula 现代插件契约（`net10.0-windows10.0.19041.0`） |
+
+**安装**：从[插件市场](https://nps.georgewu.top/market)搜索「NPS · Minecraft」，或下载 `NpsMinecraft.dll` 放进 `plugins\` 后重启宿主。
+
+**文档**：[配置教程](https://nps-plugins.yzhdemeng.dpdns.org/guide/minecraft) ｜ [更新日志](https://nps-plugins.yzhdemeng.dpdns.org/changelog/minecraft)
+
 > `DynamicIsland-MC/` 是只支持 26.1.2 Fabric 的旧实现，已被 `mod/` 取代，仅作历史参考。
 
 ---
